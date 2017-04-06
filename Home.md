@@ -8,7 +8,7 @@ As a test run, a simple job file was created and submitted in the grid to analys
 
 
 # Job Submission  
-In order to submit the job into the Grid, proxy was initiated by the command: voms-proxy-init --voms ghep Once successfully logged in, the environment variables were set:  
+In order to submit the job into the Grid, proxy was initiated by the command: **voms-proxy-init --voms ghep** Once successfully logged in, the environment variables were set:  
 export LCG_CATALOG_TYPE=lfc  
 export LFC_HOST=grid-lfc.desy.de  
   
