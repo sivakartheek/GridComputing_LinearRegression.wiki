@@ -26,13 +26,13 @@ lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_l
 lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/04cars.dat file:///lustre/krishnamurthy/04cars.dat
 # Result Analysis  
 Executing the python script graph.py displays the following result:  
-karthik@linux-6h39:~> python graph.py  
+sivakartheek@linux-6h39:-> python graph.py  
 The slope : -3.79511817293  
 The intercept : 35.6569290044  
 The correlation coefficient : -0.717048895768    
 ![](https://github.com/sivakartheek/LinearRegressionAnalysis/blob/master/result%20(1).png)  
-The correlation coefficient of -0.71705(~) indicates lesser dependencies between the variables. The reduction in the correlation factor is mainly caused due to the outliers. These points that lie far from the cluster of points have large residual values and cause significant impact on the slope of the curve. The three outlying points (above 45 miles/gallon) were neglected and the program was run again. The results indicate a 7% (~) increase in correlation of the variables.
-karthik@linux-6h39:~> python graph.py
+The correlation coefficient of -0.71705(Approx.) indicates lesser dependencies between the variables. The reduction in the correlation factor is mainly caused due to the outliers. These points that lie far from the cluster of points have large residual values and cause significant impact on the slope of the curve. The three outlying points (above 45 miles/gallon) were neglected and the program was run again. The results indicate a 7% (approx.) increase in correlation of the variables.
+sivakartheek@linux-6h39:-> python graph.py
 The slope : -3.46192153399
 The intercept : 34.370555003
 The correlation coefficient : -0.780957363333
