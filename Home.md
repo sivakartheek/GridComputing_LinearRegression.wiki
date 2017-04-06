@@ -19,11 +19,11 @@ Status check: glite-wms-job-status -i trial1 ======================= glite-wms-j
 Output check: glite-wms-job-output -i trial1 Connecting to the service https://grid-wms11.desy.de:7443/glite_wms_wmproxy_server ================================================================ JOB GET OUTPUT OUTCOME Output sandbox files for the job: https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w have been successfully retrieved and stored in the directory: /tmp/jobOutput/inamori_hQubctacohWJodhje1hf-w ================================================================ [inamori@fugg2 inamori_hQubctacohWJodhje1hf-w]$ ls data.pickle std.err std.out
 Copy output file to local directory lcg-cp --vo ghep -D srmv2 file://lustre/inamori/temp/jobOutput/inamori_hQubctacohWJodhje1hf-w/data.pickle file://lustre/inamori/data.pickle
 After plotting the graph, all the files related to the project were uploaded to the SE directory Avengers_linreg:
-lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/calculation.py file:///lustre/krishnamurthy/calculation.py
-lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/graph.py file:///lustre/krishnamurthy/graph.py
-lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/linearrig.png file:///lustre/krishnamurthy/linearrig.png
-lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/regression.jdl file:///lustre/krishnamurthy/regression.jdl
-lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/04cars.dat file:///lustre/krishnamurthy/04cars.dat
+lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/calculation.py file:///lustre/Sreerama/calculation.py
+lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/graph.py file:///lustre/Sreerama/graph.py
+lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/linearrig.png file:///lustre/Sreerama/linearrig.png
+lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/regression.jdl file:///lustre/Sreerama/regression.jdl
+lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l lfn:/grid/ghep/Avengers_linreg/04cars.dat file:///lustre/Sreerama/04cars.dat
 # Result Analysis  
 Executing the python script graph.py displays the following result:  
 sivakartheek@linux-6h39:-> python graph.py  
@@ -31,7 +31,7 @@ The slope : -3.79511817293
 The intercept : 35.6569290044  
 The correlation coefficient : -0.717048895768    
 ![](https://github.com/sivakartheek/LinearRegressionAnalysis/blob/master/result%20(1).png)  
-The correlation coefficient of -0.71705(Approx.) indicates lesser dependencies between the variables. The reduction in the correlation factor is mainly caused due to the outliers. These points that lie far from the cluster of points have large residual values and cause significant impact on the slope of the curve. The three outlying points (above 45 miles/gallon) were neglected and the program was run again. The results indicate a 7% (approx.) increase in correlation of the variables.
+The correlation coefficient of -0.71705(approx.) indicates lesser dependencies between the variables. The reduction in the correlation factor is mainly caused due to the outliers. These points that lie far from the cluster of points have large residual values and cause significant impact on the slope of the curve. The three outlying points (above 45 miles/gallon) were neglected and the program was run again. The results indicate a 7% (approx.) increase in correlation of the variables.
 sivakartheek@linux-6h39:-> python graph.py
 The slope : -3.46192153399
 The intercept : 34.370555003
