@@ -25,7 +25,7 @@ Status check: **glite-wms-job-status -i trial1**
   
 Status info for the Job : https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w Current Status: Done(Success) Logged Reason(s): - Transfer to CREAM failed due to exception: Failed to create a delegation id for job https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w: reason is std::exception - Job Terminated Successfully Exit code: 0 Status Reason: Job Terminated Successfully Destination: lcg-cream.ifh.de:8443/cream-pbs-ghep Submitted: Tue Jan 28 20:05:41 2014 CET ================================================================  
 
-Output check: **glite-wms-job-output -i trial1**    
+Output check: **glite-wms-job-output -i trial1**  
 Connecting to the service https://grid-wms11.desy.de:7443/glite_wms_wmproxy_server ================================================================ 
 JOB GET OUTPUT OUTCOME   
 Output sandbox files for the job:  
