@@ -6,11 +6,11 @@ In our analysis we model the relationship between the engine size and average mi
 The dataset from the file 04cars.dat containing details of the 420 car models was extracted for analysis. But before attempting to fit a linear model to dataset, whether there is a relationship between the variables of interest or not, was determined. If there appears to be no association between the independent and dependent variables, then fitting a linear regression model to the data probably will not provide a useful model. So a scatter plot was used to plot the dataset in the local machine. The plot indicated a decreasing trend which was satisfactory to proceed.
 As a test run, a simple job file was created and submitted in the grid to analyse the scatter plot. But the output message in std.err indicated the non-availability of the matplot library in the Grid. Hence the python script was divided into two parts. The first script file consists of the codes for extraction and calculation of the given dataset. This python script was submitted in the Grid and the output data was extracted as pickled file data.pickle. The second program extracts data from pickled file and plots the regression graph in the local machine.
 # Result Analysis  
-Executing the python script graph.py displays the following result:
-karthik@linux-6h39:~> python graph.py
-The slope : -3.79511817293
-The intercept : 35.6569290044
-The correlation coefficient : -0.717048895768  
+Executing the python script graph.py displays the following result:  
+karthik@linux-6h39:~> python graph.py  
+The slope : -3.79511817293  
+The intercept : 35.6569290044  
+The correlation coefficient : -0.717048895768    
 ![](https://github.com/sivakartheek/LinearRegressionAnalysis/blob/master/result%20(1).png)  
 The correlation coefficient of -0.71705(~) indicates lesser dependencies between the variables. The reduction in the correlation factor is mainly caused due to the outliers. These points that lie far from the cluster of points have large residual values and cause significant impact on the slope of the curve. The three outlying points (above 45 miles/gallon) were neglected and the program was run again. The results indicate a 7% (~) increase in correlation of the variables.
 karthik@linux-6h39:~> python graph.py
