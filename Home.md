@@ -6,18 +6,22 @@ In our analysis we model the relationship between the engine size and average mi
 .  
 # Preliminary Analysis  
 The dataset from the file 04cars.dat containing details of the 420 car models was extracted for analysis. But before attempting to fit a linear model to dataset, whether there is a relationship between the variables of interest or not, was determined. If there appears to be no association between the independent and dependent variables, then fitting a linear regression model to the data probably will not provide a useful model. So a scatter plot was used to plot the dataset in the local machine. The plot indicated a decreasing trend which was satisfactory to proceed.
-As a test run, a simple job file was created and submitted in the grid to analyse the scatter plot. But the output message in std.err indicated the non-availability of the matplot library in the Grid. Hence the python script was divided into two parts. The first script file consists of the codes for extraction and calculation of the given dataset. This python script was submitted in the Grid and the output data was extracted as pickled file data.pickle. The second program extracts data from pickled file and plots the regression graph in the local machine.  
+As a test run, a simple job file was created and submitted in the grid to analyse the scatter plot. But the output message in std.err indicated the non-availability of the matplot library in the Grid. Hence the python script was divided into two parts. The first script file consists of the codes for extraction and calculation of the given dataset. This python script was submitted in the Grid and the output data was extracted as pickled file data.pickle. The second program extracts data from pickled file and plots the regression graph in the local machine.
+***
+  
   
 # Python Script  
-1. # **calculation.py**  
+# **1. calculation.py**  
 Description: Python script calculation.py extracts data from the file 04cars.dat and computes the linear regression using least-squares model. A detailed alignment description of the data variables in the 04cars.dat file was referred for accessing the specific data location. Extraction of the desired values were done line by line and stored/appended in the corresponding list variables. The unavailable data denoted by "*" in 04cars.dat were neglected and only the available data was considered for calculation. A counter variable n was used to store the number of accepted data for calculation. The formula used in the calculation is given below: 
 ![](https://github.com/sivakartheek/LinearRegressionAnalysis/blob/master/Formula.jpg)  
 The extracted values and the calculated slope, y-intercept & correlation are stored as dictionary as exported as a pickle file data.pickle.  
-2. # **graph.py** 
+# **2. graph.py** 
 Description: Python script graph.py unpickles the data.pickle file and stores them in the object data. The values stored in the dictionary form are accessed and stored into different lists. These values are then plotted using matplotlib.pyplot library. The independent and the dependent variables are plotted as scatter graph. Using the class matplotlib.lines.Line2D, Linear regression line with equation a*x+b is plotted. The graph is exported as a .png file for documentation purpose. The slope, intercept and correlation values are displayed in the terminal.   
-3. # **JDL**  
+# **3. JDL**  
        **regression.jdl**  
 Description: The JDL is a type Normal with input files "calculation.py" & "04cars.dat". The output data.pickle is retrieved from the /temp/... folder where it is stored by default. StdError was encountered while trying to import matplotlib.pyplot library. As mentioned in the earlier section, this was rectified by splitting the script file into calculation.py and graph.py.  
+
+***
 
 # Job Submission  
 In order to submit the job into the Grid, proxy was initiated by the command: **voms-proxy-init --voms ghep** Once successfully logged in, the environment variables were set:  
