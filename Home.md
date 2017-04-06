@@ -7,13 +7,13 @@ The dataset from the file 04cars.dat containing details of the 420 car models wa
 As a test run, a simple job file was created and submitted in the grid to analyse the scatter plot. But the output message in std.err indicated the non-availability of the matplot library in the Grid. Hence the python script was divided into two parts. The first script file consists of the codes for extraction and calculation of the given dataset. This python script was submitted in the Grid and the output data was extracted as pickled file data.pickle. The second program extracts data from pickled file and plots the regression graph in the local machine.  
 
 
-Job Submission
+# Job Submission  
 In order to submit the job into the Grid, proxy was initiated by the command: voms-proxy-init --voms ghep Once successfully logged in, the environment variables were set: export LCG_CATALOG_TYPE=lfc
 export LFC_HOST=grid-lfc.desy.de
 A directory was created to store all the input, output & script files of this project.
 lfc–mkdir /grid/ghep/Avengers_linreg
 The jdl file is submitted into grid using the command:
-glite-wms-job-submit -o trial1 -a regression.jdl
+glite-wms-job-submit -o trial1 -a regression.jdl  
 Connecting to the service https://grid-wms11.desy.de:7443/glite_wms_wmproxy_server ====================== glite-wms-job-submit Success================= The job has been successfully submitted to the WMProxy Your job identifier is: https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w The job identifier has been saved in the following file: /lustre/inamori/trial1 ====================================================================
 Status check: glite-wms-job-status -i trial1 ======================= glite-wms-job-status Success =============== BOOKKEEPING INFORMATION: Status info for the Job : https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w Current Status: Done(Success) Logged Reason(s): - Transfer to CREAM failed due to exception: Failed to create a delegation id for job https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w: reason is std::exception - Job Terminated Successfully Exit code: 0 Status Reason: Job Terminated Successfully Destination: lcg-cream.ifh.de:8443/cream-pbs-ghep Submitted: Tue Jan 28 20:05:41 2014 CET ================================================================
 Output check: glite-wms-job-output -i trial1 Connecting to the service https://grid-wms11.desy.de:7443/glite_wms_wmproxy_server ================================================================ JOB GET OUTPUT OUTCOME Output sandbox files for the job: https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w have been successfully retrieved and stored in the directory: /tmp/jobOutput/inamori_hQubctacohWJodhje1hf-w ================================================================ [inamori@fugg2 inamori_hQubctacohWJodhje1hf-w]$ ls data.pickle std.err std.out
