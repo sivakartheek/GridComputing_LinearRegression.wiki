@@ -31,8 +31,9 @@ JOB GET OUTPUT OUTCOME
 Output sandbox files for the job:  
 https://grid-wms11.desy.de:9000/hQubctacohWJodhje1hf-w have been successfully retrieved and stored in the directory: /tmp/jobOutput/inamori_hQubctacohWJodhje1hf-w   
 ================================================================  
-[inamori@fugg2 inamori_hQubctacohWJodhje1hf-w]$ ls data.pickle std.err std.out
-Copy output file to local directory **lcg-cp --vo ghep -D srmv2**   **file://lustre/inamori/temp/jobOutput/inamori_hQubctacohWJodhje1hf-w/data.pickle**   
+[inamori@fugg2 inamori_hQubctacohWJodhje1hf-w]$ ls data.pickle std.err std.out  
+  
+Copy output file to local directory **lcg-cp --vo ghep -D srmv2**     **file://lustre/inamori/temp/jobOutput/inamori_hQubctacohWJodhje1hf-w/data.pickle**   
 **file://lustre/inamori/data.pickle**  
 After plotting the graph, all the files related to the project were uploaded to the SE directory Avengers_linreg:  
 **lcg-cr --vo ghep -d dcache-se-desy.desy.de -D srmv2 -l**   
